@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="140" viewBox="0 0 520 140">
+<rect width="520" height="140" rx="24" fill="#fff8eb"/>
+<g transform="translate(18 12)">
+<circle cx="58" cy="58" r="54" fill="#f6d36e"/>
+<path d="M26 51h62l-7 43H34z" fill="#fff" stroke="#245b3b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M88 60c28-2 26 31-2 30" fill="none" stroke="#245b3b" stroke-width="7" stroke-linecap="round"/>
+<path d="M37 50c-5-12 8-14 2-27M57 47c-5-12 8-14 2-27M75 49c-5-12 8-14 2-27" fill="none" stroke="#e98b3a" stroke-width="5" stroke-linecap="round"/>
+<path d="M40 65h35" stroke="#a95d2d" stroke-width="7" stroke-linecap="round"/>
+<circle cx="49" cy="77" r="3" fill="#263326"/><circle cx="68" cy="77" r="3" fill="#263326"/>
+<path d="M51 86q8 7 16 0" fill="none" stroke="#e98b3a" stroke-width="3" stroke-linecap="round"/>
+</g>
+<text x="145" y="76" font-family="Arial,sans-serif" font-size="58" font-weight="800" fill="#245b3b">Tea boy</text>
+<text x="149" y="108" font-family="Arial,sans-serif" font-size="16" letter-spacing="3" fill="#687264">FRESHLY BREWED HAPPINESS</text>
+</svg>
